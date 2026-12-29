@@ -61,7 +61,7 @@
 
 ## 🤖 AI Projects
 
-### 🚀 CareerPilot AI
+### 🚀 Job-Tracker
 
 An AI-powered career platform designed to help users discover job opportunities and improve their job-application workflow.
 
