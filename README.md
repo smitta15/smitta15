@@ -68,7 +68,7 @@ An AI-powered career platform designed to help users discover job opportunities 
 **Focus:** AI Agents • Job Intelligence • Resume Tailoring • Career Assistance
 
 ---
-SplitMate 💸
+### 💸 SplitMate
 
 SplitMate is a collaborative expense management application designed to simplify sharing expenses among friends and groups.
 
